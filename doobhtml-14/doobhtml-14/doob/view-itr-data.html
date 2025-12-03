@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>View ITR Data</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    body {
+      background: linear-gradient(135deg, #f0f4f8, #d9e2ec);
+      min-height: 100vh;
+    }
+    .container {
+      background: white;
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    }
+    h2 {
+      text-align: center;
+      margin-bottom: 30px;
+      color: #333;
+    }
+    .btn-gradient {
+      background: linear-gradient(90deg, #667eea, #764ba2);
+      color: white;
+      border: none;
+    }
+    .btn-gradient:hover {
+      opacity: 0.9;
+    }
+    table th, table td {
+      vertical-align: middle;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container mt-5">
+    <h2>Registered ITR Data</h2>
+
+    <div class="table-responsive">
+      <table class="table table-bordered table-striped">
+        <thead class="table-dark">
+          <tr>
+            <th>Full Name</th>
+            <th>Email</th>
+            <th>Mobile</th>
+            <th>PAN</th>
+            <th>ITR Type</th>
+            <th>Financial Year</th>
+            <th>Uploaded Document</th>
+          </tr>
+        </thead>
+        <tbody id="itrDataBody"></tbody>
+      </table>
+    </div>
+
+    <a href="itr-form.html" class="btn btn-gradient mt-3">Back to Registration</a>
+  </div>
+
+  <script>
+    const tbody = document.getElementById("itrDataBody");
+
+    // Correct API from your server.js
+    const API_URL = "http://localhost:5000/api/get-itr-data";
+
+    fetch(API_URL)
+      .then(async (res) => {
+        const contentType = res.headers.get("content-type");
+
+        // If HTML returned → backend route is wrong
+        if (!contentType || !contentType.includes("application/json")) {
+          const text = await res.text();
+          console.error("SERVER SENT HTML INSTEAD OF JSON:\n", text);
+          throw new Error("Server returned HTML instead of JSON");
+        }
+
+        return res.json();
+      })
+      .then(data => {
+        tbody.innerHTML = "";
+
+        if (!Array.isArray(data) || data.length === 0) {
+          tbody.innerHTML = `<tr><td colspan="7" class="text-center">No records found</td></tr>`;
+          return;
+        }
+
+        data.forEach(item => {
+          const tr = document.createElement("tr");
+
+          const docLink = item.fileName
+            ? `<a href="http://localhost:5000/api/download/${item._id}" target="_blank">Download</a>`
+            : "No File";
+
+          tr.innerHTML = `
+            <td>${item.fullname || 'N/A'}</td>
+            <td>${item.email || 'N/A'}</td>
+            <td>${item.mobile || 'N/A'}</td>
+            <td>${item.pan || 'N/A'}</td>
+            <td>${item.type || 'N/A'}</td>
+            <td>${item.finYear || 'N/A'}</td>
+            <td>${docLink}</td>
+          `;
+
+          tbody.appendChild(tr);
+        });
+      })
+      .catch(err => {
+        console.error("Error fetching ITR data:", err);
+        tbody.innerHTML = `<tr><td colspan="7" class="text-center text-danger">Failed to load data</td></tr>`;
+      });
+  </script>
+
+</body>
+</html>

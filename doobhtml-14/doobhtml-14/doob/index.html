@@ -1,0 +1,1095 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-style-mode" content="1"> <!-- 0 == light, 1 == dark -->
+
+    <title>LEGTTAX</title>
+
+    <link rel="shortcut icon" type="image/x-icon" href="assets/images/favicon.png">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="assets/css/vendor/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/css/plugins/animation.css">
+    <link rel="stylesheet" href="assets/css/plugins/feature.css">
+    <link rel="stylesheet" href="assets/css/plugins/magnify.min.css">
+    <link rel="stylesheet" href="assets/css/plugins/slick.css">
+    <link rel="stylesheet" href="assets/css/plugins/slick-theme.css">
+    <link rel="stylesheet" href="assets/css/plugins/lightbox.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+
+    <style>
+        /* ✅ Products dropdown fix */
+        .mainmenu .submenu {
+            position: absolute;
+            background: #0b0b0b;
+            padding: 10px 0;
+            border-radius: 8px;
+            min-width: 250px;
+            display: none;
+            z-index: 999;
+        }
+
+        .mainmenu li:hover > .submenu {
+            display: block;
+        }
+
+        .submenu li a {
+            padding: 10px 20px;
+            display: block;
+            color: #fff !important;
+            transition: 0.25s;
+        }
+
+        .submenu li a:hover {
+            background: #222;
+        }
+
+        /* ✅ Mobile dropdown fix */
+        .popup-mobile-menu .submenu {
+            display: none;
+            padding-left: 20px;
+        }
+
+        .popup-mobile-menu .has-droupdown > a::after {
+            content: " ▼";
+            font-size: 12px;
+        }
+
+        .popup-mobile-menu .has-droupdown.open > .submenu {
+            display: block;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <main class="page-wrapper">
+
+        <!-- ✅ HEADER -->
+        <header class="rainbow-header header-default header-left-align header-not-transparent header-sticky">
+            <div class="container position-relative">
+                <div class="row align-items-center">
+
+                    <div class="col-lg-9 col-md-6 col-4 position-static">
+                        <div class="header-left d-flex">
+
+                            <div class="logo">
+                                <a href="index.html">
+                                    <img class="logo-light" src="assets/images/sunrisemitra-logo.png" alt="Corporate Logo">
+                                    <img class="logo-dark" src="assets/images/logo/logo-dark.png" alt="Corporate Logo">
+                                </a>
+                            </div>
+
+                            <!-- ✅ DESKTOP MENU -->
+                            <nav class="mainmenu-nav d-none d-lg-block">
+                                <ul class="mainmenu">
+
+                                    <li><a href="index.html">Home</a></li>
+
+                                    <li><a href="about.html">About Us</a></li>
+
+                                    <!-- ✅ PRODUCTS DROPDOWN FIXED -->
+                                    <li class="has-droupdown">
+                                        <a href="#">Products</a>
+
+                                        <ul class="submenu">
+                                            <li><a href="team.html">File Income Tax Return</a></li>
+                                            <li><a href="portfolio.html">Upload Form 16</a></li>
+                                            <li><a href="testimonial.html">CA Assisted ITR Filing</a></li>
+                                            <li><a href="timeline.html">Tax Planning Optimizer</a></li>
+                                            <li><a href="tab.html">Check ITR Refund Status</a></li>
+                                            <li><a href="pricing.html">TDS Solution</a></li>
+                                            <li><a href="split.html">Plan Tax & File ITR</a></li>
+                                            <li><a href="pricing.html">NRI Tax & File ITR</a></li>
+                                            <li><a href="split.html">Tax Advisory Services</a></li>
+                                        </ul>
+                                    </li>
+
+                                    <li><a href="our_companies.html">Tools</a></li>
+
+                                    <li><a href="contact.html">Contact Us</a></li>
+
+                                </ul>
+                            </nav>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-3 col-md-6 col-8">
+                        <div class="header-right">
+                             
+
+                            <!-- ✅ Mobile menu button -->
+                            <div class="mobile-menu-bar ml--5 d-block d-lg-none">
+                                <div class="hamberger">
+                                    <button class="hamberger-button">
+                                        <i class="feather-menu"></i>
+                                    </button>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </header>
+
+        <!-- ✅ MOBILE MENU -->
+        <div class="popup-mobile-menu">
+            <div class="inner">
+                <div class="header-top">
+
+                    <div class="logo">
+                        <a href="index.html">
+                            <img class="logo-light" src="assets/images/logo/logo.png" alt="Logo">
+                            <img class="logo-dark" src="assets/images/logo/logo-dark.png" alt="Logo">
+                        </a>
+                    </div>
+
+                    <div class="close-menu">
+                        <button class="close-button"><i class="feather-x"></i></button>
+                    </div>
+                </div>
+
+                <ul class="mainmenu">
+
+                    <li><a href="index.html">Home</a></li>
+
+                    <li><a href="about.html">About</a></li>
+
+                    <!-- ✅ MOBILE PRODUCTS DROPDOWN FIXED -->
+                    <li class="has-droupdown">
+                        <a href="#">Products</a>
+
+                        <ul class="submenu">
+                            <li><a href="#">File Income Tax Return</a></li>
+                            <li><a href="#">Upload Form 16</a></li>
+                            <li><a href="#">CA Assisted ITR Filing</a></li>
+                            <li><a href="#">Tax Planning Optimizer</a></li>
+                            <li><a href="#">Check ITR Refund Status</a></li>
+                            <li><a href="#">TDS Solution</a></li>
+                            <li><a href="#">Plan Tax & File ITR</a></li>
+                            <li><a href="#">NRI Tax & File ITR</a></li>
+                            <li><a href="#">Tax Advisory Services</a></li>
+                        </ul>
+                    </li>
+
+                    <li><a href="#">Tools</a></li>
+
+                    <li><a href="contact.html">Contact Us</a></li>
+
+                </ul>
+
+            </div>
+        </div>
+  <!-- Start Split Style-4 Area  -->
+                <div class="wrapper">
+    <div class="row">
+        <div class="col-lg-12 mb--40">
+            <div class="section-title text-center" data-sal="slide-up" data-sal-duration="400" data-sal-delay="150"></div>
+        </div>
+    </div>
+
+    <div class="rainbow-splite-style"
+         style="background: linear-gradient(135deg, #1a1a1a, #000000); padding: 60px 0; border-radius: 12px;">
+        <div class="split-wrapper">
+            <div class="row g-0 radius-10 align-items-center">
+
+                <!-- ✅ LEFT CONTENT -->
+                <div class="col-lg-12 col-xl-6 col-12 order-2 order-lg-1">
+                    <div class="split-inner text-center text-xl-start">
+
+                        <h4 style="color:#ff4f5e;">-- Tax E-Filing</h4>
+
+                        <h2 class="title"
+                            data-sal="slide-up"
+                            data-sal-duration="400"
+                            data-sal-delay="200"
+                            style="background: linear-gradient(135deg, #6a11cb, #ff4f5e);
+                                   -webkit-background-clip: text;
+                                   -webkit-text-fill-color: transparent;
+                                   font-size: 42px; font-weight: 700;">
+                            Quick way to file ITR
+                        </h2>
+
+                        <p class="description mt-3"
+                           data-sal="slide-up"
+                           data-sal-duration="400"
+                           data-sal-delay="300"
+                           style="font-size:20px; color:#ccc; line-height:30px;">
+                            <strong>Total Filings Done:</strong> 15,615 <br>
+                            <strong>Total Clients Across India:</strong> 8,900
+                        </p>
+
+                        <!-- ✅ Signup + Login Buttons -->
+                        <div class="mt-4">
+                            <a href="signup.html"
+                               style="
+                                   padding: 12px 30px;
+                                   border-radius: 40px;
+                                   font-size: 16px;
+                                   font-weight: 600;
+                                   color: #fff;
+                                   background: linear-gradient(135deg, #6a11cb, #ff4f5e);
+                                   text-decoration: none;
+                                   margin-right: 15px;
+                                   display: inline-block;
+                               ">
+                               Signup
+                            </a>
+
+                            <a href="login.html"
+                               style="
+                                   padding: 12px 30px;
+                                   border-radius: 40px;
+                                   font-size: 16px;
+                                   font-weight: 600;
+                                   color: #fff;
+                                   background: linear-gradient(135deg, #ff4f5e, #6a11cb);
+                                   text-decoration: none;
+                                   display: inline-block;
+                               ">
+                               Login
+                            </a>
+                           <a href="ITR filing.html"
+   class="ms-4"
+   style="
+       padding: 12px 30px;
+       border-radius: 40px;
+       font-size: 16px;
+       font-weight: 600;
+       color: #fff;
+       background: linear-gradient(135deg, #ff4f5e, #6a11cb);
+       text-decoration: none;
+       display: inline-block;
+   ">
+   ITR filing Registration
+</a>
+
+                            <a href="admin-login.html"
+                               style="
+                                   padding: 12px 30px;
+                                   border-radius: 40px;
+                                   font-size: 16px;
+                                   font-weight: 600;
+                                   color: #fff;
+                                   background: linear-gradient(135deg, #ff4f5e, #6a11cb);
+                                   text-decoration: none;
+                                   display: inline-block;
+                                   margin-top: 20px;
+                               ">
+                               Admin Login
+                            </a>
+
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- ✅ RIGHT IMAGE -->
+                <div class="col-lg-12 col-xl-6 col-12 order-1 order-lg-2">
+                    <div class="thumbnail text-center">
+                        <img src="assets/images/split/split-03.jpg"
+                             alt="split Images"
+                             class="img-fluid"
+                             style="max-width: 450px; border-radius: 10px;">
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+</div>
+
+            </div>
+            <!-- End Split Style-4 Area  -->
+               <div class="rainbow-callto-action-area rainbow-section-gapBottom">
+                <div class="wrapper">
+                    <div class="row">
+                        <div class="col-lg-12 mb--40">
+                            <div class="section-title text-center" data-sal="slide-up" data-sal-duration="400" data-sal-delay="150">
+                                 
+                            </div>
+                        </div>
+                    </div>
+                    <div class="rainbow-callto-action clltoaction-style-default style-3 bg-image bg-image3 bg_image_fixed">
+                        <div class="container">
+                            <div class="row row--0 align-items-center content-wrapper">
+                                <div class="col-lg-8">
+                                    <div class="inner">
+                                        <div class="content text-left">
+                                            <h3>Easy Steps</h3>
+                                            <h2 class="title" data-sal="slide-up" data-sal-duration="400" data-sal-delay="200">5 Easy Steps to e-file your
+INCOME TAX Returns
+</h6></h2>
+                                                                          </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-4">
+                                   
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <style>
+    .service-box {
+        background: #0d0d0d;
+        border: 1px solid #222;
+        border-radius: 12px;
+        padding: 35px 25px;
+        min-height: 260px;   /* ✅ Increased height */
+        transition: 0.3s ease;
+        height: 100%;
+    }
+
+    .service-box:hover {
+        transform: translateY(-7px);
+        border-color: #ff4f5e;
+        box-shadow: 0 0 25px rgba(255, 79, 94, 0.3);
+    }
+
+    .service-box .icon i {
+        font-size: 48px !important;   /* ✅ Bigger icons */
+        margin-bottom: 15px;
+    }
+
+    .service-box .title {
+        font-size: 18px;
+        margin-bottom: 10px;
+    }
+
+    .service-box .desc {
+        color: #cfcfcf;
+        font-size: 14.5px;
+        margin-top: 5px;
+    }
+</style>
+<!-- Start Services Section -->
+     <div class="container" style="margin-top: -5%;">
+
+        <!-- Section Heading -->
+        <div class="row">
+            <div class="col-lg-12 text-center mb-5">
+                <h4 class="subtitle">
+                 </h4>
+             </div>
+        </div>
+
+        <!-- 5 Equal Boxes -->
+     <div class="row justify-content-center">
+
+    <!-- ✅ Box 1 -->
+    <div class="col-lg-2 col-md-4 col-sm-6 col-12 mb-4">
+        <div class="p-4 text-center rounded"
+             style="border:2px solid rgba(255,255,255,0.4); border-radius:12px;">
+
+            <div class="icon mb-3">
+                <i class="feather-user"
+                   style="
+                        font-size:48px;
+                        background:linear-gradient(135deg,#6a11cb,#ff4f5e);
+                        -webkit-background-clip:text;
+                        -webkit-text-fill-color:transparent;
+                "></i>
+            </div>
+
+            <h5 class="fw-bold text-white">Easy Sign In/Up</h5>
+        </div>
+    </div>
+
+    <!-- ✅ Box 2 -->
+    <div class="col-lg-2 col-md-4 col-sm-6 col-12 mb-4">
+        <div class="p-4 text-center rounded"
+             style="border:2px solid rgba(255,255,255,0.4); border-radius:12px;">
+
+            <div class="icon mb-3">
+                <i class="feather-dollar-sign"
+                   style="
+                        font-size:48px;
+                        background:linear-gradient(135deg,#6a11cb,#ff4f5e);
+                        -webkit-background-clip:text;
+                        -webkit-text-fill-color:transparent;
+                "></i>
+            </div>
+
+            <h5 class="fw-bold text-white">Quick Pick</h5>
+        </div>
+    </div>
+
+    <!-- ✅ Box 3 -->
+    <div class="col-lg-2 col-md-4 col-sm-6 col-12 mb-4">
+        <div class="p-4 text-center rounded"
+             style="border:2px solid rgba(255,255,255,0.4); border-radius:12px;">
+
+            <div class="icon mb-3">
+                <i class="feather-trending-up"
+                   style="
+                        font-size:48px;
+                        background:linear-gradient(135deg,#6a11cb,#ff4f5e);
+                        -webkit-background-clip:text;
+                        -webkit-text-fill-color:transparent;
+                "></i>
+            </div>
+
+            <h5 class="fw-bold text-white">Pre-Filled Data</h5>
+        </div>
+    </div>
+
+    <!-- ✅ Box 4 -->
+    <div class="col-lg-2 col-md-4 col-sm-6 col-12 mb-4">
+        <div class="p-4 text-center rounded"
+             style="border:2px solid rgba(255,255,255,0.4); border-radius:12px;">
+
+            <div class="icon mb-3">
+                <i class="feather-sliders"
+                   style="
+                        font-size:48px;
+                        background:linear-gradient(135deg,#6a11cb,#ff4f5e);
+                        -webkit-background-clip:text;
+                        -webkit-text-fill-color:transparent;
+                "></i>
+            </div>
+
+            <h5 class="fw-bold text-white">Compare Computations</h5>
+        </div>
+    </div>
+
+    <!-- ✅ Box 5 -->
+    <div class="col-lg-2 col-md-4 col-sm-6 col-12 mb-4  ">
+        <div class="p-4 text-center rounded"
+             style="border:2px solid rgba(255,255,255,0.4); border-radius:12px;">
+
+            <div class="icon mb-3 border">
+                <i class="feather-file-text"
+                   style="
+                        font-size:48px;
+                        background:linear-gradient(135deg,#6a11cb,#ff4f5e);
+                        -webkit-background-clip:text;
+                        -webkit-text-fill-color:transparent;
+                "></i>
+            </div>
+
+            <h5 class="fw-bold text-white">File ITR</h5>
+        </div>
+    </div>
+
+</div>
+
+    </div>
+</div>
+
+<!-- Service Box Styling -->
+<style>
+    .service-box {
+        background: #0d0d0d;
+        border: 1px solid #222;
+        border-radius: 10px;
+        transition: 0.3s ease;
+        height: 100%;
+    }
+
+    .service-box:hover {
+        transform: translateY(-5px);
+        border-color: #ff4f5e;
+        box-shadow: 0 0 20px rgba(255, 79, 94, 0.3);
+    }
+
+    .service-box .desc {
+        color: #bfbfbf;
+        font-size: 14px;
+        margin-top: 5px;
+    }
+</style>
+  <!-- Start Split Style-1 Area  -->
+                 <div class="wrapper">
+                    <div class="row">
+                        <div class="col-lg-12 mb--40">
+                            <div class="section-title text-center" data-sal="slide-up" data-sal-duration="400" data-sal-delay="150">
+                              </div>
+                        </div>
+                    </div>
+                    <div class="rainbow-splite-style">
+                        <div class="split-wrapper">
+                            <div class="row g-0 radius-10 align-items-center">
+                                <div class="col-lg-12 col-xl-6 col-12">
+                                    <div class="thumbnail image-left-content">
+<img src="assets/images/split/split-01.jpg" 
+     alt="split Images" 
+     class="img-fluid w-75"
+     style="margin-left: 100px;">
+
+
+
+                                    </div>
+                                </div>
+                                <div class="col-lg-12 col-xl-6 col-12">
+                                    <div class="split-inner">
+                                        <h4 class="title" data-sal="slide-up" data-sal-duration="400" data-sal-delay="200">Streamlined Tax Filing: Maximized Returns in Minutes"</h4>
+                                        <p class="description" data-sal="slide-up" data-sal-duration="400" data-sal-delay="300">We've revolutionized tax filing in India, transforming it into a swift and rewarding experience.
+                                             Our platform doesn't just file your taxes within minutes; it ensures you receive the maximum refunds in record time.</p>
+                                        <ul class="split-list" data-sal="slide-up" data-sal-duration="400" data-sal-delay="350">
+                                            <li>-  Best Service Rating</li>
+                                            <li>- 1000+ Trusted Users</li>
+                                            <li>- Top Emerging Startup of India</li>
+                                            <li>- Authorized by Income Tax Department</li>
+                                        </ul>
+                                        <div class="view-more-button mt--35" data-sal="slide-up" data-sal-duration="400" data-sal-delay="400">
+                                            <a class="btn-default" href="contact.html">Contact With Us</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- End Split Style-1 Area  -->
+             <div class="rainbow-callto-action clltoaction-style-default style-3 bg_image_fixed"
+     style="background: linear-gradient(135deg,#6a11cb,#ff4f5e); padding:60px 0;">
+
+    <div class="container">
+        <div class="row align-items-center">
+
+            <!-- ✅ Left Text Section -->
+            <div class="col-lg-5 mb-4">
+                <h6 class="text-white-50" style="letter-spacing:2px;">ACHIEVEMENT</h6>
+
+                <h2 class="text-white fw-bold" style="font-size:42px; line-height:1.3;">
+                    We Are Increasing <br>Business Success
+                </h2>
+            </div>
+
+            <!-- ✅ Right Stats Section -->
+            <div class="col-lg-7">
+                <div class="row text-white text-center">
+
+                    <!-- Stat 1 -->
+                    <div class="col-6 col-md-3 mb-4">
+                        <i class="feather-users" style="font-size:40px;"></i>
+                        <h3 class="fw-bold mt-2">6,561+</h3>
+                        <p>Satisfied Clients</p>
+                    </div>
+
+                    <!-- Stat 2 -->
+                    <div class="col-6 col-md-3 mb-4">
+                        <i class="feather-settings" style="font-size:40px;"></i>
+                        <h3 class="fw-bold mt-2">11244+</h3>
+                        <p>Transactions</p>
+                    </div>
+
+                    <!-- Stat 3 -->
+                    <div class="col-6 col-md-3 mb-4">
+                        <i class="feather-award" style="font-size:40px;"></i>
+                        <h3 class="fw-bold mt-2">250+</h3>
+                        <p>Skilled Experts</p>
+                    </div>
+
+                    <!-- Stat 4 -->
+                    <div class="col-6 col-md-3 mb-4">
+                        <i class="feather-volume-2" style="font-size:40px;"></i>
+                        <h3 class="fw-bold mt-2">590+</h3>
+                        <p>Media Posts</p>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+</div>
+<!-- Start Service__Style--1 Area  -->
+           <div class="rainbow-service-area rainbow-section-gap">
+    <div class="container">
+
+        <div class="row">
+            <div class="col-lg-12">
+                <div class="section-title text-center" data-sal="slide-up" data-sal-duration="700" data-sal-delay="100">
+                    <h4 class="subtitle">
+                        <span class="theme-gradient">OUR SERVICES</span>
+                    </h4>
+                    <h2 class="title w-600 mb--20">We Provide the Best Quality</h2>
+                </div>
+            </div>
+        </div>
+
+        <div class="row row--15 service-wrapper">
+
+            <!-- ✅ Box 1 — Income Tax Notice Assistance -->
+            <div class="col-lg-3 col-md-6 col-sm-6 col-12" data-sal="slide-up" data-sal-duration="700">
+                <div class="service service__style--1 bg-color-blackest radius mt--25 text-center rbt-border-none">
+
+                    <div class="icon">
+    <i class="feather-alert-triangle" style="font-size:45px; color:#6a11cb;"></i>
+</div>
+
+
+                    <div class="content">
+                        <h4 class="title w-600">
+                            <a href="#">Income Tax Notice Assistance</a>
+                        </h4>
+
+                        <!-- ✅ Light Gradient Button -->
+                        <a href="#" 
+                           class="btn btn-sm mt-3"
+                           style="
+                               background: linear-gradient(135deg, #a878e3, #ff9aa9);
+                               color: #fff;
+                               border-radius: 30px;
+                               padding: 7px 20px;
+                               font-weight: 600;
+                               text-decoration: none;">
+                           Read More
+                        </a>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- ✅ Box 2 — Updated Return Filing (ITR-U) -->
+            <div class="col-lg-3 col-md-6 col-sm-6 col-12" data-sal="slide-up" data-sal-duration="700" data-sal-delay="100">
+                <div class="service service__style--1 bg-color-blackest radius mt--25 text-center rbt-border-none">
+
+                    <div class="icon">
+                        <i class="feather-refresh-ccw" style="font-size:45px;"></i>
+                    </div>
+
+                    <div class="content">
+                        <h4 class="title w-600">
+                            <a href="#">Updated Return Filing (ITR-U)</a>
+                        </h4>
+
+                        <!-- ✅ Light Gradient Button -->
+                        <a href="#" 
+                           class="btn btn-sm mt-3"
+                           style="
+                               background: linear-gradient(135deg, #a878e3, #ff9aa9);
+                               color: #fff;
+                               border-radius: 30px;
+                               padding: 7px 20px;
+                               font-weight: 600;
+                               text-decoration: none;">
+                           Read More
+                        </a>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- ✅ Box 3 — File ITR Yourself (DIY Filing) -->
+            <div class="col-lg-3 col-md-6 col-sm-6 col-12" data-sal="slide-up" data-sal-duration="700" data-sal-delay="200">
+                <div class="service service__style--1 bg-color-blackest radius mt--25 text-center rbt-border-none">
+
+                    <div class="icon">
+                        <i class="feather-edit" style="font-size:45px;"></i>
+                    </div>
+
+                    <div class="content">
+                        <h4 class="title w-600">
+                            <a href="#">File ITR Yourself (DIY Filing)</a>
+                        </h4>
+
+                        <!-- ✅ Light Gradient Button -->
+                        <a href="#" 
+                           class="btn btn-sm mt-3"
+                           style="
+                               background: linear-gradient(135deg, #a878e3, #ff9aa9);
+                               color: #fff;
+                               border-radius: 30px;
+                               padding: 7px 20px;
+                               font-weight: 600;
+                               text-decoration: none;">
+                           Read More
+                        </a>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- ✅ Box 4 — Expert Assisted ITR Filing -->
+            <div class="col-lg-3 col-md-6 col-sm-6 col-12" data-sal="slide-up" data-sal-duration="700" data-sal-delay="300">
+                <div class="service service__style--1 bg-color-blackest radius mt--25 text-center rbt-border-none">
+
+                    <div class="icon">
+                        <i class="feather-user-check" style="font-size:45px;"></i>
+                    </div>
+
+                    <div class="content">
+                        <h4 class="title w-600">
+                            <a href="#">Expert Assisted ITR Filing</a>
+                        </h4>
+
+                        <!-- ✅ Light Gradient Button -->
+                        <a href="#" 
+                           class="btn btn-sm mt-3"
+                           style="
+                               background: linear-gradient(135deg, #a878e3, #ff9aa9);
+                               color: #fff;
+                               border-radius: 30px;
+                               padding: 7px 20px;
+                               font-weight: 600;
+                               text-decoration: none;">
+                           Read More
+                        </a>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+</div>
+
+            <!-- End Service__Style--1 Area  -->
+            <h5 class="ms-10" style="margin-left:60px;">Reviews</h5>
+<h3 class="ms-10" style="margin-left:60px;">We Prominent Truly Trusted
+Income Tax Solutions</h3>
+<!-- Start Service__Style--1 Area  -->
+                 <div class="container">
+                    <div class="row">
+                        <div class="col-lg-12">
+                            
+                        </div>
+                    </div>
+
+                    <div class="row row--15 service-wrapper">
+
+    <!-- ✅ Review 1 -->
+    <div class="col-lg-4 col-md-6 col-sm-6 col-12" data-sal="slide-up" data-sal-duration="700">
+        <div class="service service__style--1 bg-color-blackest radius mt--25 text-center p-4">
+
+            <!-- ✅ Circular Image -->
+            <div class="mb-3">
+                <img src="assets/images/users/user1.jpg"
+                     alt="Mallika"
+                     class="rounded-circle"
+                     style="width: 90px; height: 90px; object-fit: cover; border: 3px solid #ff4f5e;">
+            </div>
+
+            <div class="content">
+                <h4 class="title w-600"><a href="#">Mallika</a></h4>
+                <p class="description b1 color-gray mb--0">
+                    “LEGTTAX made income tax filing super easy. The whole process was smooth,
+                    fast, and stress-free. Highly recommended!”
+                </p>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- ✅ Review 2 -->
+    <div class="col-lg-4 col-md-6 col-sm-6 col-12" data-sal="slide-up" data-sal-duration="700" data-sal-delay="100">
+        <div class="service service__style--1 bg-color-blackest radius mt--25 text-center p-4">
+
+            <div class="mb-3">
+                <img src="assets/images/users/user2.jpg"
+                     alt="Ashok"
+                     class="rounded-circle"
+                     style="width: 90px; height: 90px; object-fit: cover; border: 3px solid #6a11cb;">
+            </div>
+
+            <div class="content">
+                <h4 class="title w-600"><a href="#">Ashok</a></h4>
+                <p class="description b1 color-gray mb--0">
+                    “I uploaded my Form-16 and the system auto-filled everything accurately.
+                    LEGTTAX saved me a lot of time!”
+                </p>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- ✅ Review 3 -->
+    <div class="col-lg-4 col-md-6 col-sm-6 col-12" data-sal="slide-up" data-sal-duration="700" data-sal-delay="200">
+        <div class="service service__style--1 bg-color-blackest radius mt--25 text-center p-4">
+
+            <div class="mb-3">
+                <img src="assets/images/users/user3.jpg"
+                     alt="Murthy"
+                     class="rounded-circle"
+                     style="width: 90px; height: 90px; object-fit: cover; border: 3px solid #ff9f43;">
+            </div>
+
+            <div class="content">
+                <h4 class="title w-600"><a href="#">Murthy</a></h4>
+                <p class="description b1 color-gray mb--0">
+                    “The best part is their expert assistance. Their team explained everything 
+                    clearly and helped me choose the right tax regime.”
+                </p>
+            </div>
+
+        </div>
+    </div>
+
+</div>
+
+                </div>
+            </div>
+            <!-- End Service__Style--1 Area  -->
+              <!-- Start Split Style-1 Area  -->
+v                <div class="wrapper">
+                    <div class="row">
+                        <div class="col-lg-12 mb--40">
+                            <div class="section-title text-center" data-sal="slide-up" data-sal-duration="400" data-sal-delay="150">
+                                <h4 class="subtitle"><span class="theme-gradient">See Our Faqs</span></h4>
+                                <h2 class="title w-600 mb--20">FAQ'S On filing ITR
+</h2>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="rainbow-splite-style">
+                        <div class="split-wrapper">
+                            <div class="row g-0 radius-10 align-items-center">
+                                <div class="col-lg-12 col-xl-6 col-12">
+                                   <div class="thumbnail image-left-content text-center">
+  <img src="assets/images/split/split-01.jpg" 
+       alt="split Images" 
+       class="img-fluid w-75">
+</div>
+
+                                </div>
+                                <div class="col-lg-12 col-xl-6 col-12">
+                                   <div class="accordion" id="faqAccordion" data-sal="slide-up" data-sal-duration="700">
+
+  <!-- Q1 -->
+  <div class="accordion-item bg-dark text-white mb-3 rounded">
+    <h2 class="accordion-header" id="headingOne">
+      <button class="accordion-button collapsed bg-dark text-white" type="button" 
+              data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="false" 
+              aria-controls="collapseOne">
+        What is LEGTTAX?
+      </button>
+    </h2>
+    <div id="collapseOne" class="accordion-collapse collapse" aria-labelledby="headingOne" data-bs-parent="#faqAccordion">
+      <div class="accordion-body">
+        LEGTTAX is a trusted online platform for effortless income tax filing and expert tax consultation.
+        It simplifies your return filing with guided steps and professional support.
+      </div>
+    </div>
+  </div>
+
+  <!-- Q2 -->
+  <div class="accordion-item bg-dark text-white mb-3 rounded">
+    <h2 class="accordion-header" id="headingTwo">
+      <button class="accordion-button collapsed bg-dark text-white" type="button" 
+              data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" 
+              aria-controls="collapseTwo">
+        How secure is my data with LEGTTAX?
+      </button>
+    </h2>
+    <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo" data-bs-parent="#faqAccordion">
+      <div class="accordion-body">
+        Your data is completely safe with us. LEGTTAX uses advanced encryption protocols to ensure your personal
+        and financial information remains confidential and secure.
+      </div>
+    </div>
+  </div>
+
+  <!-- Q3 -->
+  <div class="accordion-item bg-dark text-white mb-3 rounded">
+    <h2 class="accordion-header" id="headingThree">
+      <button class="accordion-button collapsed bg-dark text-white" type="button" 
+              data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" 
+              aria-controls="collapseThree">
+        Can I file my ITR myself?
+      </button>
+    </h2>
+    <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree" data-bs-parent="#faqAccordion">
+      <div class="accordion-body">
+        Yes, LEGTTAX allows you to file your ITR on your own with a simple guided process. 
+        Alternatively, you can choose expert assistance for personalized help.
+      </div>
+    </div>
+  </div>
+
+  <!-- Q4 -->
+  <div class="accordion-item bg-dark text-white mb-3 rounded">
+    <h2 class="accordion-header" id="headingFour">
+      <button class="accordion-button collapsed bg-dark text-white" type="button" 
+              data-bs-toggle="collapse" data-bs-target="#collapseFour" aria-expanded="false" 
+              aria-controls="collapseFour">
+        How can I contact LEGTTAX support?
+      </button>
+    </h2>
+    <div id="collapseFour" class="accordion-collapse collapse" aria-labelledby="headingFour" data-bs-parent="#faqAccordion">
+      <div class="accordion-body">
+        You can reach out to our support team anytime via the <a href="contact.html" class="text-info">Contact Us</a> page.
+        Our experts are available to assist you promptly with any queries.
+      </div>
+    </div>
+  </div>
+
+</div>
+
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- End Split Style-1 Area  -->
+
+
+
+
+             
+         
+
+        <!-- ✅ FOOTER -->
+       <footer class="rainbow-footer footer-style-default variation-two">
+    <div class="rainbow-callto-action clltoaction-style-default style-7">
+        <div class="container">
+            <div class="row row--0 align-items-center content-wrapper">
+
+                <div class="col-lg-8 col-md-8">
+                    <div class="inner">
+                        <div class="content text-left">
+                            <h2>About Us</h2>
+                            <p class="subtitle">
+                                Phasellus ultricies aliquam volutpat ullamcorper laoreet neque, 
+                                a lacinia curabitur lacinia mollis
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-4">
+                    <div class="call-to-btn text-left mt_sm--20 text-lg-right">
+                        <a class="btn-default" href="#">
+                            <i class="feather-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- ✅ 3 Equal Columns Footer -->
+    <div class="footer-top">
+        <div class="container">
+            <div class="row">
+
+                <!-- ✅ COLUMN 1 -->
+                <div class="col-lg-4 col-md-6 col-sm-6 col-12">
+                    <div class="rainbow-footer-widget">
+                        <h4 class="title">Services for Individuals</h4>
+                        <ul class="footer-link">
+                            <li><a href="#">Incometax Return Filing</a></li>
+                            <li><a href="#">Tax Planning & Saving</a></li>
+                            <li><a href="#">Digital Signature Certificate</a></li>
+                            <li><a href="#">Pan Card Services</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- ✅ COLUMN 2 -->
+                <div class="col-lg-4 col-md-6 col-sm-6 col-12">
+                    <div class="rainbow-footer-widget">
+                        <h4 class="title">Services for Business</h4>
+                        <ul class="footer-link">
+                            <li><a href="#">Income Tax Return Filing</a></li>
+                            <li><a href="#">GST Returns Filing</a></li>
+                            <li><a href="#">TDS Returns Filing</a></li>
+                            <li><a href="#">Tax Plannings & Savings</a></li>
+                            <li><a href="#">Digital Signature</a></li>
+                            <li><a href="#">PAN Card Signature</a></li>
+                            <li><a href="#">Company Signature</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- ✅ COLUMN 3 (NEWSLETTER) -->
+                <div class="col-lg-4 col-md-6 col-sm-6 col-12">
+                    <div class="rainbow-footer-widget">
+                        <h4 class="title">Newsletter</h4>
+                        <p>Sign up and get weekly updates.</p>
+
+                        <!-- ✅ Newsletter Email Field + Gradient Button -->
+                        <div class="newsletter-form mt-3">
+                            <div class="input-group">
+                                <input type="email" class="form-control"
+                                    placeholder="Enter your email address"
+                                    style="border-radius: 30px 0 0 30px; height: 45px;">
+
+                                <button class="btn"
+                                    style="
+                                        background: linear-gradient(135deg, #6a11cb, #ff4f5e);
+                                        color: #fff;
+                                        border-radius: 0 30px 30px 0;
+                                        padding: 0 20px;
+                                    ">
+                                    <i class="feather-send"></i>
+                                </button>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+</footer>
+
+
+<!-- ✅ COPYRIGHT SECTION -->
+<div class="copyright-area copyright-style-one">
+    <div class="container">
+        <div class="row align-items-center">
+
+            <div class="col-lg-6 col-md-8 col-sm-12 col-12">
+                <ul class="ft-menu link-hover">
+                    <li><a href="privacy-policy.html">Privacy Policy</a></li>
+                    <li><a href="#">Terms and Conditions</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </div>
+
+            <div class="col-lg-6 col-md-4 col-sm-12 col-12">
+                <div class="text-center text-lg-end">
+                    <p class="copyright-text">© LEGTTAX 2025</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+<!-- ✅ YOUR JS FILES (ALL INCLUDED) -->
+<script src="assets/js/vendor/modernizr.min.js"></script>
+<script src="assets/js/vendor/jquery.min.js"></script>
+<script src="assets/js/vendor/bootstrap.min.js"></script>
+<script src="assets/js/vendor/popper.min.js"></script>
+<script src="assets/js/vendor/waypoint.min.js"></script>
+<script src="assets/js/vendor/wow.min.js"></script>
+<script src="assets/js/vendor/counterup.min.js"></script>
+<script src="assets/js/vendor/feather.min.js"></script>
+<script src="assets/js/vendor/sal.min.js"></script>
+<script src="assets/js/vendor/masonry.js"></script>
+<script src="assets/js/vendor/imageloaded.js"></script>
+<script src="assets/js/vendor/magnify.min.js"></script>
+<script src="assets/js/vendor/lightbox.js"></script>
+<script src="assets/js/vendor/slick.min.js"></script>
+<script src="assets/js/vendor/easypie.js"></script>
+<script src="assets/js/vendor/text-type.js"></script>
+<script src="assets/js/vendor/jquery.style.swicher.js"></script>
+<script src="assets/js/vendor/js.cookie.js"></script>
+<script src="assets/js/vendor/jquery-one-page-nav.js"></script>
+
+<script src="assets/js/main.js"></script>
+
+<!-- ✅ Mobile menu dropdown activation -->
+<script>
+    $(".popup-mobile-menu .has-droupdown > a").on("click", function (e) {
+        e.preventDefault();
+        $(this).parent().toggleClass("open");
+    });
+</script>
